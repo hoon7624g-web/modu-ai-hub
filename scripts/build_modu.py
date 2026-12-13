@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 
 OUT_DIR = Path(__file__).resolve().parent.parent
-BASE_URL = "https://modu-ai-hub.vercel.app"
+BASE_URL = "https://modu-ai-hub-rho.vercel.app"
 AIO2O_URL = "https://aio2o-quantum-web.vercel.app"
 
 def asset_hash(rel: str) -> str:

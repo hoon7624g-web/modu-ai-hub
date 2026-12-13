@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://modu-ai-hub.vercel.app/sitemap.xml
+Sitemap: https://modu-ai-hub-rho.vercel.app/sitemap.xml
